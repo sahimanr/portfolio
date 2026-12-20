@@ -1,8 +1,29 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('renders portfolio sections and brand name', () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  const header = screen.getByRole('banner');
+  expect(within(header).getByText(/Sahiman codes/i)).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Code meets data clarity/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Tools & technologies/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Selected work/i })).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: /Let's connect/i })).toBeInTheDocument();
+});
+
+test('renders all portfolio skills', () => {
+  render(<App />);
+  const skillsSection = document.getElementById('skills');
+  expect(within(skillsSection).getByText('React')).toBeInTheDocument();
+  expect(within(skillsSection).getByText('SQL')).toBeInTheDocument();
+  expect(within(skillsSection).getByText('Pandas')).toBeInTheDocument();
+});
+
+test('renders direct contact links without a form', () => {
+  render(<App />);
+  const contactSection = document.getElementById('contact');
+  expect(within(contactSection).getByRole('link', { name: /Email/i })).toBeInTheDocument();
+  expect(within(contactSection).getByRole('link', { name: /GitHub/i })).toBeInTheDocument();
+  expect(within(contactSection).getByRole('link', { name: /LinkedIn/i })).toBeInTheDocument();
+  expect(contactSection.querySelector('form')).toBeNull();
 });
