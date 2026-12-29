@@ -64,4 +64,13 @@ export const projectsData = [
     tags: ['Scikit-learn', 'Pandas', 'Matplotlib','Html','CSS','Javascript'],
     repoUrl: 'https://banglore-hp-prediction-1.onrender.com/',
   },
+  {
+    id: 'news',
+    type: 'web-dev',
+    title: 'Newsday',
+    summary:
+      "A dynamic news application that provides the latest news across multiple categories, allowing users to explore current events, discover trending stories, and stay informed with a simple and user-friendly interface.",
+    tags: ['React', 'flask', 'javascript','Html','CSS'],
+    repoUrl: 'https://newsday-1.onrender.com/',
+  },
 ];
