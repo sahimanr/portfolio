@@ -52,7 +52,7 @@ export const projectsData = [
     title: 'Movie Recommendation System',
     summary:
       "A movie recommendation system that suggests similar movies based on the user's selection, helping users discover new films tailored to their interests.",
-    tags: ['Streamlit', 'Pandas', 'Numpy','Scikit-learn'],
+    tags: ['Streamlit', 'Pandas', 'Numpy', 'Scikit-learn'],
     repoUrl: 'https://movie-recommendation-system-g6ky.onrender.com/',
   },
   {
@@ -61,7 +61,7 @@ export const projectsData = [
     title: 'Bangalore House Price Predictor',
     summary:
       "A house price prediction application that estimates property prices in Bangalore based on location, size, and other property features, helping users make informed decisions.",
-    tags: ['Scikit-learn', 'Pandas', 'Matplotlib','Html','CSS','Javascript'],
+    tags: ['Scikit-learn', 'Pandas', 'Matplotlib', 'Html', 'CSS', 'Javascript'],
     repoUrl: 'https://banglore-hp-prediction-1.onrender.com/',
   },
   {
@@ -70,7 +70,11 @@ export const projectsData = [
     title: 'Newsday',
     summary:
       "A dynamic news application that provides the latest news across multiple categories, allowing users to explore current events, discover trending stories, and stay informed with a simple and user-friendly interface.",
+<<<<<<< HEAD
     tags: ['React', 'flask', 'javascript','Html','CSS'],
+=======
+    tags: ['React', 'flask', 'javascript', 'Html', 'CSS'],
+>>>>>>> 097fd1a (update)
     repoUrl: 'https://newsday-1.onrender.com/',
   },
 ];
