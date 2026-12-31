@@ -70,11 +70,9 @@ export const projectsData = [
     title: 'Newsday',
     summary:
       "A dynamic news application that provides the latest news across multiple categories, allowing users to explore current events, discover trending stories, and stay informed with a simple and user-friendly interface.",
-<<<<<<< HEAD
-    tags: ['React', 'flask', 'javascript','Html','CSS'],
-=======
+
     tags: ['React', 'flask', 'javascript', 'Html', 'CSS'],
->>>>>>> 097fd1a (update)
+
     repoUrl: 'https://newsday-1.onrender.com/',
   },
 ];
